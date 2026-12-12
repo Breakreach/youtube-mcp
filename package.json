@@ -1,0 +1,55 @@
+{
+  "name": "@breakreach/youtube-mcp",
+  "version": "0.2.0",
+  "description": "YouTube MCP server: upload and schedule videos and Shorts with a title, a thumbnail and a privacy setting, read their stats and comments, from Claude, ChatGPT or Cursor.",
+  "keywords": [
+    "youtube mcp",
+    "youtube mcp server",
+    "mcp server",
+    "model context protocol",
+    "youtube api",
+    "upload to youtube",
+    "schedule youtube videos",
+    "youtube shorts",
+    "claude",
+    "chatgpt",
+    "cursor"
+  ],
+  "homepage": "https://github.com/Breakreach/youtube-mcp",
+  "bugs": "https://github.com/Breakreach/youtube-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breakreach/youtube-mcp.git"
+  },
+  "license": "MIT",
+  "author": "Breakreach (https://www.breakreach.com)",
+  "type": "module",
+  "bin": {
+    "youtube-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "com.breakreach/youtube-mcp",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

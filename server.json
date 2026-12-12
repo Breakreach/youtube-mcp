@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.breakreach/youtube-mcp",
+  "title": "YouTube MCP Server",
+  "description": "YouTube MCP server: upload and schedule videos and Shorts, read stats and comments.",
+  "version": "0.2.0",
+  "websiteUrl": "https://github.com/Breakreach/youtube-mcp",
+  "repository": {
+    "url": "https://github.com/Breakreach/youtube-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.breakreach.com/logo-256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@breakreach/youtube-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BREAKREACH_API_KEY",
+          "description": "Breakreach API key (Settings → API & MCP), which holds the connected account",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "BREAKREACH_WORKSPACE",
+          "description": "Workspace slug, when the account has several",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
